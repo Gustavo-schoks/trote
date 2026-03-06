@@ -1,0 +1,51 @@
+body {
+    /* cor de fundo */
+    background-color:#35368d;
+    /* Definir o FlexBox como layout da página */
+    display: flex;
+    /* Centralizar na horizontal */
+    justify-content: center;
+    /* Centralizar na vertical */
+    align-items: center;
+    /* Define altura da pagina */
+    height: 100vh;
+}
+/* O ponto referencia um class */
+.Cartao {
+
+    /*cor de fundo*/
+    background-color: #fff;
+    /*espaçamento interno */
+    padding: 20px;
+    /* cantos arredondados */
+    border-radius: 10px;
+    /* alinhamento de texto */
+    text-align: center;
+}
+button {
+    background-color: #ff0000;
+    /*cor do texto*/
+    color:white;
+    border-radius: 10px;
+    /*10px é em cima e em baixo e 20px é na esquerda e na direita */
+    padding: 10px 20px;
+    /* sem borda */
+    border: none;
+    /* cria um ponteiro de mouse */
+    cursor: pointer;
+}
+/* quando o usuário passar o mouse sobre o botão */
+button:hover{
+    background-color:rgb(240, 58, 58);
+}
+/* referencia a class imagem */
+.imagem {
+    /* largura da imagem*/
+    width: 120px;
+    /* altura da imagem */
+    height: 120px;
+    /* deixar a imagem circular */
+    border-radius: 50%;
+    /* adicionar borda colorida */
+    border:3px solid #181a5f;
+}
